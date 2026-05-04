@@ -1,0 +1,16 @@
+{
+  "health_endpoint": "/status",
+  "predict_endpoint": "/infer",
+  "port": 8888,
+  "health_response": {
+    "alive": true,
+    "service": "SpeedCargo shipping_days API"
+  },
+  "test_input": {
+    "weight_kg": 32.1,
+    "distance_km": 334.4,
+    "is_express": 1,
+    "warehouse_load": 2
+  },
+  "prediction": 9.651
+}

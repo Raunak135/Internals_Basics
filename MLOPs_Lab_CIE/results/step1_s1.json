@@ -1,0 +1,18 @@
+{
+  "experiment_name": "speedcargo-shipping-days",
+  "models": [
+    {
+      "name": "RandomForest",
+      "mae": 0.6326,
+      "rmse": 0.9059
+    },
+    {
+      "name": "GradientBoosting",
+      "mae": 0.9122,
+      "rmse": 0.9969
+    }
+  ],
+  "best_model": "RandomForest",
+  "best_metric_name": "mae",
+  "best_metric_value": 0.6326
+}

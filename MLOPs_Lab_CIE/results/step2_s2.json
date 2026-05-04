@@ -1,0 +1,13 @@
+{
+  "search_type": "grid",
+  "n_folds": 3,
+  "total_trials": 27,
+  "best_params": {
+    "n_estimators": 200,
+    "learning_rate": 0.1,
+    "max_depth": 3
+  },
+  "best_mae": 0.9172,
+  "best_cv_mae": 1.2717,
+  "parent_run_name": "tuning-speedcargo"
+}
